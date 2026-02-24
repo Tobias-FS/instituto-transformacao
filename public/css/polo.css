@@ -1,0 +1,181 @@
+.polo-page {
+  background-color: var(--color-bg-light);
+}
+
+/* HERO */
+.polo-hero {
+  padding: 6rem 0 4rem;
+  background-color: #f8fafc;
+}
+
+.polo-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.polo-badge {
+  display: inline-block;
+  background-color: var(--color-accent);
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.polo-hero-texto h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.polo-hero-texto p {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+.polo-hero-img img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.polo-intro {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: #0f172a;
+}
+
+.polo-info-rapida {
+  margin-top: 2rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.polo-info-rapida div {
+  background: #ffffff;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--color-accent);
+  font-size: 0.95rem;
+}
+
+/* SEÇÕES */
+.polo-sobre,
+.polo-modalidades,
+.polo-horarios,
+.polo-equipe,
+.polo-mapa {
+  padding: 4rem 0;
+}
+
+.polo-sobre h2,
+.polo-modalidades h2,
+.polo-horarios h2,
+.polo-equipe h2,
+.polo-mapa h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* MODALIDADES */
+.polo-modalidades-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 1rem;
+}
+
+.polo-modalidades-grid li {
+  background: #dddee1;
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  border-top: 3px solid var(--color-brand);
+}
+
+/* HORÁRIOS */
+/* .polo-tabela-wrapper {
+  overflow-x: auto;
+}
+
+.polo-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: #020617;
+  color: #fff;
+}
+
+.polo-tabela th,
+.polo-tabela td {
+  padding: 0.75rem;
+  border: 1px solid #1e293b;
+  text-align: center;
+} */
+
+/* EQUIPE */
+.polo-equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 2rem;
+}
+
+.polo-membro {
+  background: #dddee1;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  border-top: 4px solid var(--color-brand);
+}
+
+.polo-membro img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.polo-membro span {
+  font-size: 0.9rem;
+  /* color: var(--color-accent); */
+  font-weight: 600;
+}
+
+/* MAPA */
+.mapa-box {
+  width: 100%;
+  height: 380px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid #e5e7eb;
+}
+
+.mapa-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.polo-endereco-texto {
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--color-text-muted);
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .polo-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .polo-hero-texto h1 {
+    font-size: 2.2rem;
+  }
+}

@@ -8,9 +8,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./public/css/style.css">
   <title>Instituto Transformação</title>
+  <script src="./public/js/carrousel.js" defer></script>
 </head>
 <body>
-    <!-- Navbar -->
     <header class="site-header">
         <nav class="navbar" aria-label="Navegação principal">
             <a href="#inicio" class="logo" aria-label="Página inicial do Instituto Transformação">
@@ -21,7 +21,7 @@
                 <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#servicos">Serviços</a></li>
                 <li><a href="#horario">Horários</a></li>
-                <li><a href="./public/html/eventos.html">Eventos</a></li>
+                <!-- <li><a href="./public/html/eventos.html">Eventos</a></li> -->
                 <li><a href="#equipe">Equipe</a></li>
                 <li><a href="#doacoes">Doações</a></li>
                 <li><a href="#contato">Contato</a></li>
@@ -42,7 +42,7 @@
                 </a>
             </div>
             <div class="imagem-inicio">
-                <img src="./public/img/jj-f1-removebg-preview.png" alt="">
+                <img src="./public/img/logo_page.png" alt="">
             </div>
         </div>
     </section>
@@ -88,7 +88,7 @@
             <article class="sobre-destaque">
                 <figure class="destaque-imagem">
                     <img 
-                    src="./public/img/ana.jpg" 
+                    src="./public/img/imgcrianca.png" 
                     alt="Atleta do projeto social durante treino no tatame"
                     loading="lazy"
                     />
@@ -107,264 +107,211 @@
                 </div>
             </article>
         </div>
-    </section>
+        
+        <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Galeria de imagens do projeto">
+            <h2 class="memoria-title">Memórias que constroem o legado</h2>
 
-    <!-- <section id="servicos" class="servicos" aria-labelledby="servicos-title">
-        <div class="container">
-            <header class="servicos-header">
-                <h2 id="servicos-title">Nossas atividades</h2>
-                <p class="servicos-lead">
-                    Cada modalidade é pensada como uma ferramenta de desenvolvimento físico,
-                    emocional e social.
-                </p>
-            </header>
+            <button class="carousel-btn prev" aria-label="Imagem anterior">❮</button>
 
-            <ul class="servicos-lista">
-                <li>
-                    <article class="servico-card">
-                    <h3>Jiu-Jitsu Adulto Misto</h3>
-                    <p>
-                        Turma voltada para homens e mulheres, com foco no desenvolvimento técnico,
-                        condicionamento físico e fortalecimento de valores como disciplina,
-                        respeito e perseverança.
-                    </p>
-                    </article>
+            <div class="carousel-track-container">
+              <ul class="carousel-track">
+
+                <li class="carousel-slide current">
+                  <img src="./public/img/foto-01.jpeg" alt="Aula infantil no tatame">
                 </li>
-                <li>
-                    <article class="servico-card">
-                    <h3>Jiu-Jitsu Infantil</h3>
-                    <p>
-                        Mais do que aprender golpes, as crianças desenvolvem coordenação,
-                        confiança, convivência social e respeito ao próximo desde cedo.
-                    </p>
-                    </article>
+
+                <li class="carousel-slide">
+                  <img src="./public/img/foto-02.jpeg" alt="Primeira turma formada no projeto">
                 </li>
-                <li>
-                    <article class="servico-card">
-                    <h3>Jiu-Jitsu Feminino</h3>
-                    <p>
-                        Um espaço seguro e acolhedor para mulheres que buscam saúde,
-                        fortalecimento físico, autodefesa e autonomia.
-                    </p>
-                    </article>
+
+                <li class="carousel-slide">
+                  <img src="./public/img/foto-03.jpeg" alt="Treino feminino no projeto">
                 </li>
-                <li>
-                    <article class="servico-card">
-                    <h3>Judô</h3>
-                    <p>
-                        Modalidade que contribui para o desenvolvimento motor,
-                        disciplina e formação educacional, ampliando o alcance do
-                        projeto dentro da comunidade.
-                    </p>
-                    </article>
+
+                <li class="carousel-slide">
+                  <img src="./public/img/foto-03.jpeg" alt="Evento comunitário do Instituto Transformação">
                 </li>
-                <li>
-                    <article class="servico-card">
-                    <h3>Pilates</h3>
-                    <p>
-                        Atividade voltada à saúde, reabilitação e qualidade de vida,
-                        complementando o cuidado físico oferecido pelo Instituto.
-                    </p>
-                    </article>
+
+                <li class="carousel-slide">
+                  <img src="./public/img/foto-02.jpeg" alt="Formatura de faixas no projeto">
                 </li>
-            </ul>
-        </div>
-    </section> -->
+
+                <li class="carousel-slide">
+                  <img src="./public/img/foto-02.jpeg" alt="Ação social com crianças">
+                </li>
+
+                <li class="carousel-slide">
+                  <img src="./public/img/foto-02.jpeg" alt="Treino coletivo no tatame">
+                </li>
+
+                <li class="carousel-slide">
+                  <img src="./public/img/foto-02.jpeg" alt="Comunidade reunida no projeto">
+                </li>
+
+              </ul>
+            </div>
+
+            <button class="carousel-btn next" aria-label="Próxima imagem">❯</button>
+
+          </div>
+      </section>
 
     <section id="servicos" class="servicos" aria-labelledby="servicos-title">
-  <div class="container">
+      <div class="container">
 
-    <header class="servicos-header">
-      <h2 id="servicos-title">Nossas atividades</h2>
-      <p class="servicos-lead">
-        Esporte, educação e inclusão como ferramentas de transformação social.
-      </p>
-    </header>
+        <header class="servicos-header">
+          <h2 id="servicos-title">Nossas atividades</h2>
+          <p class="servicos-lead">
+            Esporte, educação e inclusão como ferramentas de transformação social.
+          </p>
+        </header>
 
-    <!-- MODALIDADES ESPORTIVAS -->
-    <ul class="servicos-lista">
+        <ul class="servicos-lista">
 
-      <li>
-        <article class="servico-card">
-          <img src="./public/img/imgcrianca.png" alt="Aula de jiu-jitsu adulto no tatame">
-          <h3>Jiu-Jitsu Adulto Misto</h3>
-          <p>Desenvolvimento técnico, condicionamento físico e fortalecimento de valores.</p>
+          <li>
+            <article class="servico-card">
+              <img src="./public/img/imgcrianca.png" alt="Aula de jiu-jitsu adulto no tatame">
+              <h3>Jiu-Jitsu Adulto Misto</h3>
+              <p>Desenvolvimento técnico, condicionamento físico e fortalecimento de valores.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="servico-card">
+              <img src="./public/img/imgcrianca.png" alt="Crianças treinando jiu-jitsu">
+              <h3>Jiu-Jitsu Infantil</h3>
+              <p>Coordenação, confiança, convivência social e respeito desde cedo.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="servico-card">
+              <img src="./public/img/imgcrianca.png" alt="Treino de jiu-jitsu feminino">
+              <h3>Jiu-Jitsu Feminino</h3>
+              <p>Espaço seguro para fortalecimento físico, autodefesa e autonomia.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="servico-card">
+              <img src="./public/img/imgcrianca.png" alt="Aula de judô com crianças">
+              <h3>Judô</h3>
+              <p>Disciplina, desenvolvimento motor e formação educacional.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="servico-card">
+              <img src="./public/img/imgcrianca.png" alt="Treino de muay thai">
+              <h3>Muay Thai</h3>
+              <p>Condicionamento físico, disciplina e autoconfiança.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="servico-card">
+              <img src="./public/img/imgcrianca.png" alt="Aula de ginástica">
+              <h3>Ginástica</h3>
+              <p>Promoção da saúde, mobilidade e qualidade de vida.</p>
+            </article>
+          </li>
+
+        </ul>
+
+        <article class="servicos-destaque">
+          <h3>Educação e inclusão</h3>
+          <p>
+            Além das modalidades esportivas, o Instituto Transformação oferece
+            aulas de <strong>língua portuguesa para refugiados</strong> e atende
+            alunos com <strong>necessidades especiais</strong>, reforçando o
+            compromisso com inclusão, acolhimento e cidadania.
+          </p>
         </article>
-      </li>
 
-      <li>
-        <article class="servico-card">
-          <img src="./public/img/imgcrianca.png" alt="Crianças treinando jiu-jitsu">
-          <h3>Jiu-Jitsu Infantil</h3>
-          <p>Coordenação, confiança, convivência social e respeito desde cedo.</p>
-        </article>
-      </li>
+      </div>
+    </section>
 
-      <li>
-        <article class="servico-card">
-          <img src="./public/img/imgcrianca.png" alt="Treino de jiu-jitsu feminino">
-          <h3>Jiu-Jitsu Feminino</h3>
-          <p>Espaço seguro para fortalecimento físico, autodefesa e autonomia.</p>
-        </article>
-      </li>
+    <section id="polos" class="polos" aria-labelledby="polos-title">
+      <div class="container">
 
-      <li>
-        <article class="servico-card">
-          <img src="./public/img/imgcrianca.png" alt="Aula de judô com crianças">
-          <h3>Judô</h3>
-          <p>Disciplina, desenvolvimento motor e formação educacional.</p>
-        </article>
-      </li>
+        <header class="polos-header">
+          <h2 id="polos-title">Nossos polos</h2>
+          <p class="polos-lead">
+            O Instituto Transformação atua em diferentes territórios, adaptando suas
+            atividades à realidade de cada comunidade.
+          </p>
+        </header>
 
-      <li>
-        <article class="servico-card">
-          <img src="./public/img/imgcrianca.png" alt="Treino de muay thai">
-          <h3>Muay Thai</h3>
-          <p>Condicionamento físico, disciplina e autoconfiança.</p>
-        </article>
-      </li>
+        <div class="polos-grid">
 
-      <li>
-        <article class="servico-card">
-          <img src="./public/img/imgcrianca.png" alt="Aula de ginástica">
-          <h3>Ginástica</h3>
-          <p>Promoção da saúde, mobilidade e qualidade de vida.</p>
-        </article>
-      </li>
-
-    </ul>
-
-    <!-- DESTAQUE SOCIAL -->
-    <article class="servicos-destaque">
-      <h3>Educação e inclusão</h3>
-      <p>
-        Além das modalidades esportivas, o Instituto Transformação oferece
-        aulas de <strong>língua portuguesa para refugiados</strong> e atende
-        alunos com <strong>necessidades especiais</strong>, reforçando o
-        compromisso com inclusão, acolhimento e cidadania.
-      </p>
-    </article>
-
-  </div>
-</section>
-
-    
-    <section id="horario" class="horarios" aria-labelledby="horarios-title">
-        <div class="container">
-            <header class="horarios-header">
-                <h2 id="horarios-title">Horários das atividades</h2>
-                <p class="horarios-lead">
-                    Confira os dias e horários das turmas disponíveis em cada modalidade.
-                </p>
-            </header>
-
-            <div class="tabela-wrapper" tabindex="0">
-                <table class="tabela-horarios">
-                    <caption>
-                    Grade semanal de horários das atividades do Instituto Transformação
-                    </caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Atividade</th>
-                            <th scope="col">Turma</th>
-                            <th scope="col">Segunda</th>
-                            <th scope="col">Terça</th>
-                            <th scope="col">Quarta</th>
-                            <th scope="col">Quinta</th>
-                            <th scope="col">Sábado</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- JIU-JITSU -->
-                        <tr>
-                            <th scope="rowgroup" rowspan="4">Jiu-Jitsu</th>
-                            <th scope="row">Infantil 1 (até 9 anos)</th>
-                            <td>18:15</td>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>18:15</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Infantil 2 (+10 anos)</th>
-                            <td>19:00</td>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>19:00</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Feminino (+13 anos)</th>
-                            <td>—</td>
-                            <td>18:30</td>
-                            <td>18:30</td>
-                            <td>—</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Adulto Misto (+13 anos)</th>
-                            <td>19:45</td>
-                            <td>19:30</td>
-                            <td>19:30</td>
-                            <td>19:45</td>
-                            <td>10:30</td>
-                        </tr>
-                        <!-- JUDÔ -->
-                        <tr>
-                            <th scope="rowgroup" rowspan="3">Judô</th>
-                            <th scope="row">Infantil 1 (até 9 anos)</th>
-                            <td>—</td>
-                            <td>18:30</td>
-                            <td>18:30</td>
-                            <td>—</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Infantil 2 (+10 anos)</th>
-                            <td>—</td>
-                            <td>19:15</td>
-                            <td>19:15</td>
-                            <td>—</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Adulto Misto (+13 anos)</th>
-                            <td>18:30</td>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>18:30</td>
-                            <td>—</td>
-                        </tr>
-                        <!-- PILATES -->
-                        <tr>
-                            <th scope="rowgroup" rowspan="3">Pilates</th>
-                            <th scope="row">Estímulo Psicomotor</th>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>17:30</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Adulto 1</th>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>18:30</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Adulto 2</th>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>19:30</td>
-                            <td>—</td>
-                        </tr>
-                    </tbody>
-                </table>
+          <article class="polo-card">
+            <div class="polo-header">
+              <h3>Polo UERJ</h3>
+              <span class="polo-tag">Sede</span>
             </div>
+
+            <p class="polo-endereco">
+              Lagoinha · Nova Friburgo/RJ
+            </p>
+
+            <ul class="polo-modalidades">
+              <li>Jiu-Jitsu Infantil</li>
+              <li>Jiu-Jitsu Adulto</li>
+              <li>Jiu-Jitsu Feminino</li>
+              <li>Judô</li>
+              <li>Pilates</li>
+            </ul>
+
+            <a href="./public/html/polo.html" class="btn-polo">
+              Ver detalhes do polo
+            </a>
+          </article>
+
+          <article class="polo-card">
+            <div class="polo-header">
+              <h3>Polo Conselheiro</h3>
+              <span class="polo-tag">Parceria</span>
+            </div>
+
+            <p class="polo-endereco">
+              Conselheiro · Nova Friburgo/RJ
+            </p>
+
+            <ul class="polo-modalidades">
+              <li>Jiu-Jitsu Adulto</li>
+              <li>Muay Thai</li>
+              <li>Ginástica</li>
+              <li>Projetos educacionais</li>
+            </ul>
+
+            <a href="./public/html/polos/uerj.html" class="btn-polo">
+              Ver detalhes do polo
+            </a>
+          </article>
+
+          <article class="polo-card polo-card-disabled">
+            <div class="polo-header">
+              <h3>Novo polo</h3>
+              <span class="polo-tag">Em implantação</span>
+            </div>
+
+            <p class="polo-endereco">
+              Em breve · Nova comunidade
+            </p>
+
+            <ul class="polo-modalidades">
+              <li>Modalidades em definição</li>
+              <li>Equipe em formação</li>
+              <li>Estrutura em implantação</li>
+            </ul>
+
+            <span class="btn-polo disabled">
+              Em breve
+            </span>
+          </article>
+
         </div>
+      </div>
     </section>
 
     <section id="equipe" class="equipe" aria-labelledby="equipe-title">
@@ -502,59 +449,88 @@
     </section>
 
     <section id="doacoes" class="doacoes" aria-labelledby="doacoes-title">
-        <div class="container">
+      <div class="container">
 
-            <header class="doacoes-header">
-            <h2 id="doacoes-title">Faça parte da transformação</h2>
-            <p class="doacoes-lead">
-                Sua contribuição mantém o projeto ativo e permite que mais crianças
-                e jovens tenham acesso ao esporte, à educação e a um futuro melhor.
+        <header class="doacoes-header">
+          <h2 id="doacoes-title">Faça parte da transformação</h2>
+          <p class="doacoes-lead">
+            Sua contribuição mantém o projeto ativo e permite que mais crianças
+            e jovens tenham acesso ao esporte, à educação e a um futuro melhor.
+          </p>
+        </header>
+
+        <div class="doacoes-grid">
+
+          <article class="doacao-card destaque">
+            <h3>💳 Doação online</h3>
+
+            <p class="descricao">
+              Escolha entre uma contribuição única ou mensal.
+              Todas as transações são processadas com segurança pelo Stripe.
             </p>
-            </header>
 
-            <div class="doacoes-conteudo">
+            <div class="modalidades">
 
-            <article class="doacao-card">
-                <h3>Doação em dinheiro</h3>
-                <p>
-                Contribuições financeiras ajudam na manutenção do espaço,
-                compra de materiais e apoio às atividades do projeto.
-                </p>
+              <div class="modalidade">
+                <h4>Doação única</h4>
+                <p>Contribuição pontual, sem cobrança recorrente.</p>
+                <a href="#" class="btn-primary">Doar uma vez</a>
+              </div>
 
-                <div class="pix-box" role="group" aria-labelledby="pix-title">
-                <p id="pix-title"><strong>PIX para doação:</strong></p>
-                <p class="pix-chave">
-                    pix@projetojj.com.br
-                </p>
-                </div>
-            </article>
-
-            <article class="doacao-card">
-                <h3>Doação de materiais</h3>
-                <p>
-                Também aceitamos doações de kimonos, faixas e materiais esportivos
-                em bom estado. Esses itens fazem diferença direta no dia a dia
-                dos alunos.
-                </p>
-                <p>
-                Para combinar a entrega, entre em contato conosco.
-                </p>
-            </article>
+              <div class="modalidade">
+                <h4>Doação mensal</h4>
+                <p>Contribuição automática mensal. Cancelamento a qualquer momento.</p>
+                <a href="#" class="btn-secondary">Doar mensalmente</a>
+              </div>
 
             </div>
 
+            <div class="seguranca">
+              🔒 Pagamento seguro via Stripe com criptografia de dados.
+            </div>
+          </article>
+
+          <article class="doacao-card">
+            <h3>🎒 Doação de materiais</h3>
+            <p>
+              Aceitamos doações de kimonos, faixas e materiais esportivos
+              em bom estado.
+            </p>
+            <p>
+              Entre em contato conosco para combinar a entrega.
+            </p>
+          </article>
+
         </div>
+
+        <div class="transparencia">
+          <p>
+            Transparência: os recursos arrecadados são destinados à manutenção
+            do espaço, compra de materiais e apoio educacional aos alunos.
+          </p>
+        </div>
+
+      </div>
     </section>
 
-
-    <!-- Contato -->
     <footer id="contato" class="footer">
-        <div class="contato-container">
-            <p><strong>Instituto Transformação</strong></p>
-            <p>Rua Exemplo, 123 – Nova Friburgo, RJ</p>
-            <p>contato@projetojj.com.br</p>
-            <p>© 2025 · Projeto Social de Jiu-Jitsu</p>
+      <div class="contato-container">
+
+        <div class="footer-info">
+          <p><strong>Instituto Transformação</strong></p>
+          <p>Rua Exemplo, 123 – Nova Friburgo, RJ</p>
+          <p>contato@projetojj.com.br</p>
         </div>
+
+        <div class="footer-links">
+          <a href="public/html/transparencia.html">Transparência</a>
+        </div>
+
+        <p class="footer-copy">
+          © 2025 · Projeto Social de Jiu-Jitsu
+        </p>
+
+      </div>
     </footer>
 </body>
 </html>
