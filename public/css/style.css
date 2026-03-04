@@ -75,7 +75,7 @@ body {
 /* --------------- */
 /* Inicio -------- */
 /* --------------- */
-
+/* 
 .inicio {
   min-height: 100vh;
   display: flex;
@@ -131,6 +131,82 @@ body {
 
 .btn-doacao:focus-visible {
   box-shadow: 0 0 0 3px var(--color-focus);
+} */
+
+.inicio {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-bg-light);
+  overflow: hidden;
+}
+
+.bg-logo {
+  position: absolute;
+  inset: 0;
+  background: url("../img/logo_page.png") no-repeat center;
+  background-size: 55%;
+  opacity: 0.15; /* Ajuste aqui a transparência */
+  z-index: 0;
+  pointer-events: none;
+}
+
+.conteudo-inicio {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.texto-inicio h1 {
+  font-size: clamp(2.8rem, 5vw, 3.8rem);
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+  color: var(--color-text-dark);
+}
+
+.texto-inicio p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+  margin-bottom: 1.2rem;
+  max-width: 550px;
+}
+
+.frase-impacto {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--color-text-dark);
+}
+
+.video-inicio video {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.btn-doacao {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: var(--color-accent);
+  color: #fff;
+  padding: 0.9rem 1.8rem;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-doacao:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
 }
 
 /* --------------- */
@@ -803,6 +879,42 @@ body {
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
+}
+
+.parceiros {
+  margin-top: 8rem;
+  text-align: center;
+}
+
+.parceiros-titulo {
+  font-size: 1.8rem;
+  margin-bottom: 2.5rem;
+  color: #e8edf2;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.parceiros-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.parceiros-grid img {
+  max-width: 140px;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  filter: grayscale(100%);
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.parceiros-grid img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.05);
 }
 
 /* --------------- */
