@@ -3,39 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instituto Transformação | Jiu-Jitsu social em Nova Friburgo</title>
+  <meta name="description" content="Projeto social de jiu-jitsu, judô, muay thai e educação em Nova Friburgo – RJ desde 2005. Aulas gratuitas para crianças, jovens, mulheres e pessoas com deficiência.">
+
+  <link rel="canonical" href="">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Instituto Transformação">
+  <meta property="og:title" content="Instituto Transformação | Mais que jiu-jitsu">
+  <meta property="og:description" content="Projeto social de jiu-jitsu em Nova Friburgo – RJ desde 2005. Esporte, educação e inclusão para crianças, jovens e famílias.">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="public/img/foto-02.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="./public/img/logo.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Instituto Transformação",
+    "alternateName": "Lagoinha Jiu-Jitsu",
+    "url": "",
+    "logo": "public/img/logo.png",
+    "email": "institutotransformacao.nf@gmail.com",
+    "foundingDate": "2005-04-11",
+    "description": "Projeto social de jiu-jitsu, judô, muay thai, ginástica e letramento em Nova Friburgo – RJ.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Bonfim, 25 - Vila Amélia",
+      "addressLocality": "Nova Friburgo",
+      "addressRegion": "RJ",
+      "postalCode": "28625-570",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./public/css/style.css">
-  <title>Instituto Transformação</title>
   <script src="./public/js/carrossel.js" defer></script>
 </head>
 <body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
     <header class="site-header">
         <nav class="navbar" aria-label="Navegação principal">
-            <a href="#inicio" class="logo" aria-label="Página inicial do Instituto Transformação">
-                <img src="./public/img/logo.png" alt="Instituto Transformação - Projeto social de Jiu-Jitsu">
+            <a href="#inicio" class="logo">
+                <img src="./public/img/logo.png" alt="Instituto Transformação – início" width="278" height="285">
             </a>
             <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#inicio">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#servicos">Atividades</a></li>
                 <li><a href="#polos">Polos</a></li>
                 <li><a href="#equipe">Equipe</a></li>
                 <!-- <li><a href="#doacoes">Doações</a></li> -->
                 <li><a href="#contato">Contato</a></li>
             </ul>
-        </nav>        
+        </nav>
     </header>
 
-    <section id="inicio" class="inicio" aria-label="Início">
+    <main id="conteudo" tabindex="-1">
+
+    <section id="inicio" class="inicio" aria-labelledby="inicio-title">
         <div class="bg-logo"></div>
 
         <div class="conteudo-inicio">
 
             <div class="texto-inicio">
-                <h1>Mais que jiu-jitsu.</h1>
-                <h2></h2>
+                <h1 id="inicio-title">Mais que jiu-jitsu.</h1>
 
                 <p>
                   <strong>Um espaço de transformação e pertencimento.</strong>
@@ -50,7 +88,9 @@
             </div>
 
             <div class="video-inicio">
-                <video autoplay muted loop playsinline>
+                <!-- WCAG 2.2.2: "controls" permite pausar o vídeo; o JS pausa sozinho se o usuário pediu menos movimento -->
+                <video autoplay muted loop playsinline controls
+                       aria-label="Vídeo de apresentação do projeto: alunos em treino e eventos do Instituto Transformação">
                     <source src="./public/video/projeto.mp4" type="video/mp4">
                     Seu navegador não suporta vídeo.
                 </video>
@@ -59,7 +99,7 @@
         </div>
     </section>
 
-    <section id="sobre" class="sobre" aria-labelledby="História do projeto">
+    <section id="sobre" class="sobre" aria-labelledby="sobre-title">
         <div class="container">
             <header class="sobre-header">
                 <h2 id="sobre-title">Nossa história</h2>
@@ -72,8 +112,8 @@
                 <li class="evento-historico">
                     <h3>2005 · Onde tudo começou</h3>
                     <p>
-                    Tudo começou em 11 de abril de 2005, no bairro Lagoinha, em Nova Friburgo – RJ, com um sonho simples e transformador: 
-                    garantir que nenhuma criança fosse privada de oportunidades por falta de acesso ao esporte. Assim nasceu o Lagoinha Jiu-Jitsu, 
+                    Tudo começou em 11 de abril de 2005, no bairro Lagoinha, em Nova Friburgo – RJ, com um sonho simples e transformador:
+                    garantir que nenhuma criança fosse privada de oportunidades por falta de acesso ao esporte. Assim nasceu o Lagoinha Jiu-Jitsu,
                     oferecendo aulas gratuitas e abrindo caminhos para um futuro mais digno.
                     </p>
                 </li>
@@ -81,9 +121,9 @@
                 <li class="evento-historico">
                     <h3>2011 · Quando desistir não era uma opção</h3>
                     <p>
-                    Após a tragédia que marcou profundamente a Região Serrana, a escola do bairro precisou passar por obras emergenciais, e o espaço onde funcionava a 
+                    Após a tragédia que marcou profundamente a Região Serrana, a escola do bairro precisou passar por obras emergenciais, e o espaço onde funcionava a
                     academia foi requisitado pela Prefeitura para abrigar temporariamente os alunos.
-                    Diante da perda do local de treino, o projeto enfrentou um dos seus momentos mais desafiadores. Mas desistir nunca foi uma alternativa. 
+                    Diante da perda do local de treino, o projeto enfrentou um dos seus momentos mais desafiadores. Mas desistir nunca foi uma alternativa.
                     Mesmo sem estrutura adequada, as atividades continuaram em uma velha serralheria, provando que o verdadeiro alicerce do projeto não era o espaço físico,
                     mas sim o compromisso com as crianças, com a comunidade e com a transformação de vidas.
                     </p>
@@ -94,7 +134,7 @@
                     <p>
                     A parceria com a Universidade do Estado do Rio de Janeiro (UERJ) marcou o início de uma nova fase. Em um espaço cinco vezes maior,
                     sonhos ganharam mais espaço para crescer.
-                    Com estrutura ampliada e novas modalidades, o projeto expandiu seu alcance e reforçou seu compromisso com a inclusão, 
+                    Com estrutura ampliada e novas modalidades, o projeto expandiu seu alcance e reforçou seu compromisso com a inclusão,
                     a educação e a transformação social.
                     </p>
                 </li>
@@ -102,9 +142,10 @@
 
             <article class="sobre-destaque">
                 <figure class="destaque-imagem">
-                    <img 
-                    src="./public/img/imgcrianca.png" 
-                    alt="Atleta do projeto social durante treino no tatame"
+                    <img
+                    src="./public/img/imgcrianca.png"
+                    alt="Professor faixa-preta sorrindo enquanto amarra a faixa branca no quimono de uma aluna pequena"
+                    width="645" height="888"
                     loading="lazy"
                     />
                 </figure>
@@ -112,63 +153,50 @@
                 <div class="destaque-texto">
                     <h3>Um legado que vai além do tatame</h3>
                     <p>
-                    Ao longo dos anos, vimos crianças crescerem, superarem desafios e se tornarem líderes, professores e referências para novas gerações. 
-                    Crianças que iniciaram no projeto ainda pequenas hoje são adultos formados, faixas-pretas e multiplicadores do conhecimento, 
+                    Ao longo dos anos, vimos crianças crescerem, superarem desafios e se tornarem líderes, professores e referências para novas gerações.
+                    Crianças que iniciaram no projeto ainda pequenas hoje são adultos formados, faixas-pretas e multiplicadores do conhecimento,
                     provando que investir na infância é transformar o futuro.
                     </p>
                     <p>
-                    O Instituto Transformação constrói muito mais do que atletas. É um espaço de formação humana, onde ética, responsabilidade, 
-                    respeito e disciplina são pilares tão importantes quanto a prática esportiva. 
+                    O Instituto Transformação constrói muito mais do que atletas. É um espaço de formação humana, onde ética, responsabilidade,
+                    respeito e disciplina são pilares tão importantes quanto a prática esportiva.
                     </p>
                 </div>
             </article>
         </div>
-        
-        <div class="carrossel" role="region" aria-roledescription="carrossel" aria-label="Galeria de imagens do projeto">
-            <h2 class="memoria-title">Memórias que constroem o legado</h2>
 
-            <button class="carrossel-btn prev" aria-label="Imagem anterior">❮</button>
+        <div class="carrossel" role="region" aria-roledescription="carrossel" aria-labelledby="memoria-title">
+            <h2 id="memoria-title" class="memoria-title">Memórias que constroem o legado</h2>
+
+            <button type="button" class="carrossel-btn prev" aria-label="Foto anterior">❮</button>
 
             <div class="carrossel-track-container">
-              <ul class="carrossel-track">
+              <div class="carrossel-track">
 
-                <li class="carrossel-slide current">
-                  <img src="./public/img/foto-01.jpeg" alt="Aula infantil no tatame">
-                </li>
+                <div class="carrossel-slide current" role="group" aria-roledescription="slide" aria-label="1 de 3">
+                  <img src="./public/img/foto-01.jpeg" width="1080" height="720"
+                       alt="Dois alunos sorridentes de quimono segurando seus certificados de faixa verde">
+                </div>
 
-                <li class="carrossel-slide">
-                  <img src="./public/img/foto-02.jpeg" alt="Primeira turma formada no projeto">
-                </li>
+                <div class="carrossel-slide" role="group" aria-roledescription="slide" aria-label="2 de 3">
+                  <img src="./public/img/foto-02.jpeg" width="1599" height="1066" loading="lazy"
+                       alt="Foto de turma com dezenas de alunos de quimono azul e branco reunidos no tatame, muitos segurando certificados">
+                </div>
 
-                <li class="carrossel-slide">
-                  <img src="./public/img/foto-03.jpeg" alt="Treino feminino no projeto">
-                </li>
+                <div class="carrossel-slide" role="group" aria-roledescription="slide" aria-label="3 de 3">
+                  <img src="./public/img/foto-03.jpeg" width="1200" height="1600" loading="lazy"
+                       alt="Crianças sentadas no ginásio assistindo a uma apresentação com violão em um evento comunitário">
+                </div>
 
-                <li class="carrossel-slide">
-                  <img src="./public/img/foto-03.jpeg" alt="Evento comunitário do Instituto Transformação">
-                </li>
+                <!-- Adicione novas fotos aqui, cada uma com um alt que descreva o que aparece nela
+                     e atualize o aria-label ("1 de N") de todos os slides. -->
 
-                <li class="carrossel-slide">
-                  <img src="./public/img/foto-02.jpeg" alt="Formatura de faixas no projeto">
-                </li>
-
-                <li class="carrossel-slide">
-                  <img src="./public/img/foto-02.jpeg" alt="Ação social com crianças">
-                </li>
-
-                <li class="carrossel-slide">
-                  <img src="./public/img/foto-02.jpeg" alt="Treino coletivo no tatame">
-                </li>
-
-                <li class="carrossel-slide">
-                  <img src="./public/img/foto-02.jpeg" alt="Comunidade reunida no projeto">
-                </li>
-
-              </ul>
+              </div>
             </div>
 
-            <button class="carrossel-btn next" aria-label="Próxima imagem">❯</button>
+            <button type="button" class="carrossel-btn next" aria-label="Próxima foto">❯</button>
 
+            <p class="sr-only" aria-live="polite" id="carrossel-status"></p>
           </div>
       </section>
 
@@ -182,11 +210,13 @@
           </p>
         </header>
 
+        <!-- As imagens dos cards são ilustrativas (alt="") porque hoje todas usam a mesma foto.
+             Ao trocar por fotos de cada modalidade, descreva a foto no alt. -->
         <ul class="servicos-lista">
 
           <li>
             <article class="servico-card">
-              <img src="./public/img/imgcrianca.png" alt="Aula de jiu-jitsu adulto no tatame">
+              <img src="./public/img/imgcrianca.png" alt="" width="645" height="888" loading="lazy">
               <h3>Jiu-Jitsu Adulto Misto</h3>
               <p>Desenvolvimento técnico, condicionamento físico e fortalecimento de valores.</p>
             </article>
@@ -194,7 +224,7 @@
 
           <li>
             <article class="servico-card">
-              <img src="./public/img/imgcrianca.png" alt="Crianças treinando jiu-jitsu">
+              <img src="./public/img/imgcrianca.png" alt="" width="645" height="888" loading="lazy">
               <h3>Jiu-Jitsu Infantil</h3>
               <p>Coordenação, confiança, convivência social e respeito desde cedo.</p>
             </article>
@@ -202,7 +232,7 @@
 
           <li>
             <article class="servico-card">
-              <img src="./public/img/imgcrianca.png" alt="Treino de jiu-jitsu feminino">
+              <img src="./public/img/imgcrianca.png" alt="" width="645" height="888" loading="lazy">
               <h3>Jiu-Jitsu Feminino</h3>
               <p>Espaço seguro para fortalecimento físico, autodefesa e autonomia.</p>
             </article>
@@ -210,7 +240,7 @@
 
           <li>
             <article class="servico-card">
-              <img src="./public/img/imgcrianca.png" alt="Aula de judô com crianças">
+              <img src="./public/img/imgcrianca.png" alt="" width="645" height="888" loading="lazy">
               <h3>Judô</h3>
               <p>Disciplina, desenvolvimento motor e formação educacional.</p>
             </article>
@@ -218,7 +248,7 @@
 
           <li>
             <article class="servico-card">
-              <img src="./public/img/imgcrianca.png" alt="Treino de muay thai">
+              <img src="./public/img/imgcrianca.png" alt="" width="645" height="888" loading="lazy">
               <h3>Muay Thai</h3>
               <p>Condicionamento físico, disciplina e autoconfiança.</p>
             </article>
@@ -226,7 +256,7 @@
 
           <li>
             <article class="servico-card">
-              <img src="./public/img/imgcrianca.png" alt="Aula de ginástica">
+              <img src="./public/img/imgcrianca.png" alt="" width="645" height="888" loading="lazy">
               <h3>Ginástica</h3>
               <p>Promoção da saúde, mobilidade e qualidade de vida.</p>
             </article>
@@ -237,8 +267,8 @@
         <article class="servicos-destaque">
           <h3>Educação e inclusão</h3>
           <p>
-            Além das modalidades esportivas, o Instituto Transformação amplia seu impacto por meio da educação. 
-            Com o projeto “Palavras que Transformam”, oferecemos aulas de letramento voltadas para crianças com dificuldades na alfabetização e 
+            Além das modalidades esportivas, o Instituto Transformação amplia seu impacto por meio da educação.
+            Com o projeto “Palavras que Transformam”, oferecemos aulas de letramento voltadas para crianças com dificuldades na alfabetização e
             para crianças neuroatípicas que não conseguem se desenvolver plenamente pelos métodos tradicionais da educação formal.
           </p>
           <p>
@@ -268,6 +298,7 @@
               <span class="polo-tag">Sede</span>
             </div>
 
+            <!-- ATENÇÃO: confirme o endereço. Aqui diz "Lagoinha", mas a página do polo e o rodapé dizem Vila Amélia. -->
             <p class="polo-endereco">
               Lagoinha · Nova Friburgo/RJ
             </p>
@@ -281,7 +312,7 @@
             </ul>
 
             <a href="./public/html/polo-uerj.html" class="btn-polo">
-              Ver detalhes do polo
+              Ver detalhes do polo<span class="sr-only"> UERJ</span>
             </a>
           </article>
 
@@ -303,7 +334,7 @@
             </ul>
 
             <a href="./public/html/polo-conselheiro.html" class="btn-polo">
-              Ver detalhes do polo
+              Ver detalhes do polo<span class="sr-only"> Conselheiro</span>
             </a>
           </article>
         </div>
@@ -319,15 +350,13 @@
                     todos os dias.
                 </p>
             </header>
+            <!-- PENDENTE: Leonardo, Thamires, Marlon e Alan estão usando a foto de ana.jpg.
+                 Troque pela foto real de cada pessoa (o alt já está com o nome certo). -->
             <ul class="equipe-lista">
                 <li>
                     <article class="membro-equipe">
                     <figure class="membro-foto">
-                        <img 
-                        src="./public/img/ana.jpg"
-                        alt="Leonardo, mestre de jiu-jitsu e fundador do Projeto Transformação"
-                        loading="lazy"
-                        />
+                        <img src="./public/img/ana.jpg" alt="Foto de Leonardo" width="960" height="960" loading="lazy" />
                     </figure>
                     <div class="membro-info">
                         <h3>Leonardo</h3>
@@ -344,11 +373,7 @@
                 <li>
                     <article class="membro-equipe">
                     <figure class="membro-foto">
-                        <img 
-                        src="./public/img/ana.jpg"
-                        alt="Thamires, integrante da equipe do Instituto Transformação"
-                        loading="lazy"
-                        />
+                        <img src="./public/img/ana.jpg" alt="Foto de Thamires" width="960" height="960" loading="lazy" />
                     </figure>
                     <div class="membro-info">
                         <h3>Thamires</h3>
@@ -364,11 +389,7 @@
                 <li>
                     <article class="membro-equipe">
                     <figure class="membro-foto">
-                        <img 
-                        src="./public/img/ana.jpg"
-                        alt="Marlon, integrante da equipe do Instituto Transformação"
-                        loading="lazy"
-                        />
+                        <img src="./public/img/ana.jpg" alt="Foto de Marlon" width="960" height="960" loading="lazy" />
                     </figure>
                     <div class="membro-info">
                         <h3>Marlon</h3>
@@ -384,11 +405,7 @@
                 <li>
                     <article class="membro-equipe">
                     <figure class="membro-foto">
-                        <img 
-                        src="./public/img/jose.jpg"
-                        alt="José, integrante da equipe do Instituto Transformação"
-                        loading="lazy"
-                        />
+                        <img src="./public/img/jose.jpg" alt="José sorrindo, de quimono preto e faixa preta, no tatame" width="960" height="960" loading="lazy" />
                     </figure>
                     <div class="membro-info">
                         <h3>José</h3>
@@ -404,11 +421,7 @@
                 <li>
                     <article class="membro-equipe">
                     <figure class="membro-foto">
-                        <img 
-                        src="./public/img/ana.jpg"
-                        alt="Ana Clara, integrante da equipe do Instituto Transformação"
-                        loading="lazy"
-                        />
+                        <img src="./public/img/ana.jpg" alt="Ana Clara sorrindo, sentada no tatame de quimono preto" width="960" height="960" loading="lazy" />
                     </figure>
                     <div class="membro-info">
                         <h3>Ana Clara</h3>
@@ -424,11 +437,7 @@
                 <li>
                     <article class="membro-equipe">
                     <figure class="membro-foto">
-                        <img 
-                        src="./public/img/ana.jpg"
-                        alt="Alan, integrante da equipe do Instituto Transformação"
-                        loading="lazy"
-                        />
+                        <img src="./public/img/ana.jpg" alt="Foto de Alan" width="960" height="960" loading="lazy" />
                     </figure>
                     <div class="membro-info">
                         <h3>Alan</h3>
@@ -450,7 +459,7 @@
         <header class="doacoes-header">
           <h2 id="doacoes-title">Faça parte da transformação</h2>
           <p class="doacoes-lead">
-            Ao contribuir com o Instituto Transformação, você investe diretamente em inclusão social, 
+            Ao contribuir com o Instituto Transformação, você investe diretamente em inclusão social,
             formação cidadã e oportunidades concretas para crianças e jovens da comunidade.
             Juntos, ampliamos o acesso ao esporte, a educação e a um futuro com mais possibilidades.
           </p>
@@ -459,7 +468,7 @@
         <div class="doacoes-grid">
 
           <article class="doacao-card destaque">
-            <h3>💳 Doação online</h3>
+            <h3><span aria-hidden="true">💳 </span>Doação online</h3>
 
             <p class="descricao">
               Escolha entre uma contribuição única ou mensal.
@@ -471,30 +480,32 @@
               <div class="modalidade">
                 <h4>Doação única</h4>
                 <p>Contribuição pontual, sem cobrança recorrente.</p>
+                <!-- PENDENTE: colocar o link de pagamento do Stripe no href -->
                 <a href="#" class="btn-primary">Doar uma vez</a>
               </div>
 
               <div class="modalidade">
                 <h4>Doação mensal</h4>
                 <p>Contribuição automática mensal. Cancelamento a qualquer momento.</p>
+                <!-- PENDENTE: colocar o link de assinatura do Stripe no href -->
                 <a href="#" class="btn-secondary">Doar mensalmente</a>
               </div>
 
             </div>
 
-            <div class="seguranca">
-              🔒 Pagamento seguro via Stripe com criptografia de dados.
-            </div>
+            <p class="seguranca">
+              <span aria-hidden="true">🔒 </span>Pagamento seguro via Stripe com criptografia de dados.
+            </p>
           </article>
 
           <article class="doacao-card">
-            <h3>🎒 Doação de materiais</h3>
+            <h3><span aria-hidden="true">🎒 </span>Doação de materiais</h3>
             <p>
               Aceitamos doações de kimonos, faixas e materiais esportivos
               em bom estado.
             </p>
             <p>
-              Entre em contato conosco para combinar a entrega.
+              <a href="#contato" class="link-claro">Entre em contato conosco</a> para combinar a entrega.
             </p>
           </article>
 
@@ -504,41 +515,40 @@
           <p>
             Transparência: os recursos arrecadados são destinados à manutenção
             do espaço, compra de materiais e apoio educacional aos alunos.
+            <a href="./public/html/transparencia.html" class="link-claro">Veja o portal de transparência</a>.
           </p>
         </div>
 
+        <!-- Seção de parceiros oculta: as 5 imagens eram o logo do próprio Instituto, com alt "Logo Parceiro 1..5".
+             Para reativar, use o logo real de cada parceiro e coloque o nome da empresa no alt.
         <div class="parceiros">
-
           <h3 class="parceiros-titulo">Parceiros que acreditam na nossa missão</h3>
-
           <div class="parceiros-grid">
-            <img src="./public/img/logo_page.png" alt="Logo Parceiro 1">
-            <img src="./public/img/logo_page.png" alt="Logo Parceiro 2">
-            <img src="./public/img/logo_page.png" alt="Logo Parceiro 3">
-            <img src="./public/img/logo_page.png" alt="Logo Parceiro 4">
-            <img src="./public/img/logo_page.png" alt="Logo Parceiro 5">
+            <img src="./public/img/parceiro-1.png" alt="Nome do Parceiro 1">
           </div>
-
         </div>
+        -->
 
       </div>
     </section>
 
-    <footer id="contato" class="footer">
+    </main>
+
+    <footer id="contato" class="footer" tabindex="-1">
       <div class="contato-container">
 
-        <div class="footer-info">
-          <p><strong>Instituto Transformação</strong></p>
-          <p>Rua Bonfim, 25 - Vila Amélia, Nova Friburgo - RJ, CEP 28625-570. </p>
-          <p>institutotransformacao.nf@gmail.com</p>
-        </div>
+        <h2 class="footer-titulo">Instituto Transformação</h2>
+        <address class="footer-info">
+          <p>Rua Bonfim, 25 - Vila Amélia, Nova Friburgo - RJ, CEP 28625-570.</p>
+          <p><a href="mailto:institutotransformacao.nf@gmail.com">institutotransformacao.nf@gmail.com</a></p>
+        </address>
 
-        <div class="footer-links">
-          <a href="public/html/transparencia.html">Transparência</a>
-        </div>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="./public/html/transparencia.html">Transparência</a>
+        </nav>
 
         <p class="footer-copy">
-          © 2025 · Projeto Social de Jiu-Jitsu
+          © 2026 · Instituto Transformação · Projeto Social de Jiu-Jitsu
         </p>
 
       </div>
