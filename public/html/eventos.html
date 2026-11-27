@@ -3,48 +3,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventos | Instituto Transformação</title>
+  <meta name="description" content="Campeonatos, treinões e apresentações do Instituto Transformação em Nova Friburgo – RJ.">
+  <!-- Página fora do Google enquanto as datas estiverem desatualizadas e ela não tiver link no menu.
+       Ao atualizar os eventos, apague a linha abaixo, adicione o link no menu e inclua a página no sitemap.xml. -->
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" type="image/png" href="../img/logo.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
-  <title>Instituto Transformação</title>
 </head>
 <body>
-    <!-- Navbar -->
-    <header class="navbar">
-        <div class="logo">
-            <img src="../img/logo.png" alt="Logo do Instituto">
-        </div>
-        <ul class="nav-links">
-            <li><a href="../../index.html">Inicio</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#horario">Horários</a></li>
-            <li><a href="./public/html/eventos.html">Eventos</a></li>
-            <li><a href="#equipe">Equipe</a></li>
-            <li><a href="#doacoes">Doações</a></li>
-            <li><a href="#contato">Contato</a></li>
-        </ul>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegação principal">
+            <a href="../../index.html" class="logo">
+                <img src="../img/logo.png" alt="Instituto Transformação – página inicial" width="278" height="285">
+            </a>
+            <ul class="nav-links">
+                <li><a href="../../index.html#inicio">Início</a></li>
+                <li><a href="../../index.html#sobre">Sobre</a></li>
+                <li><a href="../../index.html#servicos">Atividades</a></li>
+                <li><a href="./polo-uerj.html#horario">Horários</a></li>
+                <li><a href="./eventos.html" aria-current="page">Eventos</a></li>
+                <li><a href="../../index.html#equipe">Equipe</a></li>
+                <li><a href="../../index.html#contato">Contato</a></li>
+            </ul>
+        </nav>
     </header>
-<body>
-    <section id="eventos" class="eventos">
-        <div class="eventos-container">
-            <h2>Eventos da Academia</h2>
-            <div class="eventos-conteudo">
-                <div class="evento">
-                    <h3>Campeonato Interno</h3>
-                    <p>15 de Outubro, 2025</p>
-                </div>
-                <div class="evento">
-                    <h3>Treinão Aberto</h3>
-                    <p">5 de Novembro, 2025</p>
-                </div>
-                <div class="evento">
-                    <h3>Apresentação na Comunidade</h3>
-                    <p>20 de Dezembro, 2025</p>
-                </div>
+
+    <main id="conteudo" tabindex="-1">
+        <section id="eventos" class="eventos" aria-labelledby="eventos-title">
+            <div class="container">
+                <h1 id="eventos-title">Eventos da Academia</h1>
+                <!-- PENDENTE: as datas abaixo são de 2025 -->
+                <ul class="eventos-conteudo">
+                    <li class="evento">
+                        <h2>Campeonato Interno</h2>
+                        <p><time datetime="2025-10-15">15 de outubro de 2025</time></p>
+                    </li>
+                    <li class="evento">
+                        <h2>Treinão Aberto</h2>
+                        <p><time datetime="2025-11-05">5 de novembro de 2025</time></p>
+                    </li>
+                    <li class="evento">
+                        <h2>Apresentação na Comunidade</h2>
+                        <p><time datetime="2025-12-20">20 de dezembro de 2025</time></p>
+                    </li>
+                </ul>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+      <div class="contato-container">
+        <p><strong>Instituto Transformação</strong></p>
+        <p><a href="mailto:institutotransformacao.nf@gmail.com">institutotransformacao.nf@gmail.com</a></p>
+        <p class="footer-copy">© 2026 · Projeto Social</p>
+      </div>
+    </footer>
 </body>
 </html>

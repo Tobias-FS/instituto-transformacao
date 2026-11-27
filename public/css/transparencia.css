@@ -44,12 +44,30 @@
   margin-bottom: 0.75rem;
 }
 
+/* Sublinhado sempre visível: o link não depende só da cor (WCAG 1.4.1) */
 .doc-list a {
-  text-decoration: none;
-  color: #2563eb;
+  color: #1d4ed8;
   font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .doc-list a:hover {
-  text-decoration: underline;
+  color: #1e3a8a;
+}
+
+.doc-info {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #475569;
+}
+
+@media (max-width: 768px) {
+  .transparencia-page {
+    padding: 3rem 0;
+  }
+
+  .transparencia-header h1 {
+    font-size: 2rem;
+  }
 }

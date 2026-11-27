@@ -3,44 +3,56 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Polo Conselheiro | Instituto Transformação</title>
+  <meta name="description" content="Polo Conselheiro do Instituto Transformação em Nova Friburgo – RJ: modalidades, horários e equipe.">
+  <!-- Página ainda com textos provisórios ("Por texto", "Rua Exemplo"): fica fora do Google até ser preenchida.
+       Quando o conteúdo estiver pronto, apague a linha abaixo e inclua a página no sitemap.xml. -->
+  <meta name="robots" content="noindex, follow">
+
+  <link rel="canonical" href="https://SEU-DOMINIO.org.br/public/html/polo-conselheiro.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Polo Conselheiro | Instituto Transformação">
+  <meta property="og:description" content="Modalidades e horários do Polo Conselheiro do Instituto Transformação em Nova Friburgo – RJ.">
+  <meta property="og:url" content="https://SEU-DOMINIO.org.br/public/html/polo-conselheiro.html">
+  <meta property="og:image" content="https://SEU-DOMINIO.org.br/public/img/foto-02.jpeg">
+  <link rel="icon" type="image/png" href="../img/logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
 
-  <!-- CSS global -->
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/polo.css">
-
-  <title>Polo Lagoinha | Instituto Transformação</title>
 </head>
 
 <body>
 
+<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
 <header class="site-header">
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Navegação principal">
     <a href="../../index.html" class="logo">
-      <img src="../img/logo.png" alt="Instituto Transformação">
+      <img src="../img/logo.png" alt="Instituto Transformação – página inicial" width="278" height="285">
     </a>
     <ul class="nav-links">
       <li><a href="../../index.html#inicio">Início</a></li>
-      <li><a href="../../index.html#servicos">Modalidades</a></li>
       <li><a href="../../index.html#polos">Polos</a></li>
-      <li><a href="../../index.html#doacoes">Doações</a></li>
+      <li><a href="../../index.html#contato">Contato</a></li>
     </ul>
   </nav>
 </header>
 
-<main class="polo-page">
+<main id="conteudo" class="polo-page" tabindex="-1">
 
-  <!-- HERO + SOBRE -->
-<section class="polo-hero">
+<section class="polo-hero" aria-labelledby="polo-title">
   <div class="container polo-hero-grid">
 
     <div class="polo-hero-texto">
       <span class="polo-badge">Filial</span>
-      <h1>Polo Conselheiro</h1>
+      <h1 id="polo-title">Polo Conselheiro</h1>
 
+      <!-- PENDENTE: texto de apresentação do polo -->
       <p class="polo-intro">
         Por texto
       </p>
@@ -49,29 +61,31 @@
         Por texto
       </p>
 
-      <div class="polo-info-rapida">
+      <dl class="polo-info-rapida">
         <div>
-          <strong>Fundado em:</strong>
-          <span>2024</span>
+          <dt>Fundado em:</dt>
+          <dd>2024</dd>
         </div>
         <div>
-          <strong>Alunos atendidos:</strong>
-          <span>+120</span>
+          <dt>Alunos atendidos:</dt>
+          <dd>+120</dd>
         </div>
-      </div>
+      </dl>
     </div>
 
     <div class="polo-hero-img">
-      <img src="../img/logo_page.png" alt="Polo UERJ">
+      <img src="../img/logo_page.png" alt="" width="421" height="594">
     </div>
 
   </div>
 </section>
 
-  <section class="polo-modalidades">
+  <section class="polo-modalidades" aria-labelledby="modalidades-title">
     <div class="container">
-      <h2>Modalidades oferecidas neste polo</h2>
+      <h2 id="modalidades-title">Modalidades oferecidas neste polo</h2>
 
+      <!-- ATENÇÃO: a página inicial lista para este polo Jiu-Jitsu Adulto, Muay Thai, Ginástica e Projetos educacionais.
+           Confirme a lista certa (a grade de horários abaixo também é cópia da do Polo UERJ). -->
       <ul class="polo-modalidades-grid">
         <li>Jiu-Jitsu Infantil</li>
         <li>Jiu-Jitsu Adulto</li>
@@ -91,10 +105,10 @@
                 </p>
             </header>
 
-            <div class="tabela-wrapper" tabindex="0">
+            <div class="tabela-wrapper" tabindex="0" role="region" aria-labelledby="tabela-caption">
                 <table class="tabela-horarios">
-                    <caption>
-                    Grade semanal de horários das atividades do Instituto Transformação
+                    <caption id="tabela-caption">
+                    Grade semanal de horários do Polo Conselheiro
                     </caption>
                     <thead>
                         <tr>
@@ -112,26 +126,26 @@
                             <th scope="rowgroup" rowspan="4">Jiu-Jitsu</th>
                             <th scope="row">Infantil 1 (até 9 anos)</th>
                             <td>18:15</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>18:15</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="row">Infantil 2 (+10 anos)</th>
                             <td>19:00</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>19:00</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="row">Feminino (+13 anos)</th>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>18:30</td>
                             <td>18:30</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="row">Adulto Misto (+13 anos)</th>
@@ -144,52 +158,52 @@
                         <tr>
                             <th scope="rowgroup" rowspan="3">Judô</th>
                             <th scope="row">Infantil 1 (até 9 anos)</th>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>18:30</td>
                             <td>18:30</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="row">Infantil 2 (+10 anos)</th>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>19:15</td>
                             <td>19:15</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="row">Adulto Misto (+13 anos)</th>
                             <td>18:30</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>18:30</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="rowgroup" rowspan="3">Pilates</th>
                             <th scope="row">Estímulo Psicomotor</th>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>17:30</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="row">Adulto 1</th>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>18:30</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                         <tr>
                             <th scope="row">Adulto 2</th>
-                            <td>—</td>
-                            <td>—</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                             <td>19:30</td>
-                            <td>—</td>
+                            <td><span aria-hidden="true">—</span><span class="sr-only">sem aula</span></td>
                         </tr>
                     </tbody>
                 </table>
@@ -197,43 +211,44 @@
         </div>
     </section>
 
-  <section class="polo-equipe">
+  <section class="polo-equipe" aria-labelledby="equipe-title">
     <div class="container">
-      <h2>Equipe do polo</h2>
+      <h2 id="equipe-title">Equipe do polo</h2>
 
+      <!-- PENDENTE: confirmar a equipe deste polo. Leonardo e Thamires estão usando a foto de ana.jpg. -->
       <div class="polo-equipe-grid">
 
         <article class="polo-membro">
-          <img src="../img/ana.jpg" alt="Leonardo">
+          <img src="../img/ana.jpg" alt="Foto de Leonardo" width="960" height="960" loading="lazy">
           <h3>Leonardo</h3>
-          <span>Coordenador do polo</span>
+          <p>Coordenador do polo</p>
         </article>
 
         <article class="polo-membro">
-          <img src="../img/ana.jpg" alt="Thamires">
+          <img src="../img/ana.jpg" alt="Foto de Thamires" width="960" height="960" loading="lazy">
           <h3>Thamires</h3>
-          <span>Instrutora</span>
+          <p>Instrutora</p>
         </article>
 
       </div>
     </div>
   </section>
 
-  <section class="polo-mapa">
+  <section class="polo-mapa" aria-labelledby="mapa-title">
     <div class="container">
-      <h2>Onde estamos</h2>
+      <h2 id="mapa-title">Onde estamos</h2>
 
+      <!-- PENDENTE: endereço real do polo e mapa do Google com esse endereço -->
       <div class="mapa-box">
-        <iframe 
+        <iframe title="Mapa do Google com a localização do Polo Conselheiro em Nova Friburgo"
           src="https://www.google.com/maps?q=Nova+Friburgo+RJ&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade">
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade">
         </iframe>
       </div>
 
-      <p class="polo-endereco-texto">
+      <address class="polo-endereco-texto">
         Rua Exemplo, 123 – Lagoinha · Nova Friburgo/RJ
-      </p>
+      </address>
     </div>
   </section>
 
@@ -242,7 +257,11 @@
 <footer class="footer">
   <div class="contato-container">
     <p><strong>Instituto Transformação</strong></p>
-    <p>© 2025 · Projeto Social</p>
+    <p><a href="mailto:institutotransformacao.nf@gmail.com">institutotransformacao.nf@gmail.com</a></p>
+    <nav class="footer-links" aria-label="Links do rodapé">
+      <a href="./transparencia.html">Transparência</a>
+    </nav>
+    <p class="footer-copy">© 2026 · Projeto Social</p>
   </div>
 </footer>
 

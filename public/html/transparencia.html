@@ -3,14 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Transparência | Projeto JJ</title>
+  <title>Portal de Transparência | Instituto Transformação</title>
+  <meta name="description" content="Estatuto, ata de fundação, CNPJ, relatórios de atividades e prestação de contas do Instituto Transformação, de Nova Friburgo – RJ.">
+
+  <link rel="canonical" href="https://SEU-DOMINIO.org.br/public/html/transparencia.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Portal de Transparência | Instituto Transformação">
+  <meta property="og:description" content="Documentos institucionais e prestação de contas do Instituto Transformação.">
+  <meta property="og:url" content="https://SEU-DOMINIO.org.br/public/html/transparencia.html">
+  <meta property="og:image" content="https://SEU-DOMINIO.org.br/public/img/foto-02.jpeg">
+  <link rel="icon" type="image/png" href="../img/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="../css/style.css" />
   <link rel="stylesheet" href="../css/transparencia.css" />
 </head>
 
 <body>
 
-  <main class="transparencia-page">
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a href="../../index.html" class="logo">
+        <img src="../img/logo.png" alt="Instituto Transformação – página inicial" width="278" height="285">
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#inicio">Início</a></li>
+        <li><a href="../../index.html#polos">Polos</a></li>
+        <li><a href="../../index.html#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="transparencia-page" tabindex="-1">
     <div class="container">
 
       <header class="transparencia-header">
@@ -21,50 +51,53 @@
           relacionados às atividades do projeto.
         </p>
       </header>
-      
-      <section class="transparencia-section">
-        <h2>Documentos Institucionais</h2>
+
+      <!-- PENDENTE: os PDFs abaixo ainda não existem no site. Crie a pasta public/html/docs/
+           e coloque os arquivos com estes nomes, senão os links dão erro 404 (o Search Console aponta isso). -->
+
+      <section class="transparencia-section" aria-labelledby="docs-inst">
+        <h2 id="docs-inst">Documentos Institucionais</h2>
         <ul class="doc-list">
           <li>
-            <a href="docs/estatuto-social.pdf" target="_blank">
-              Estatuto Social
+            <a href="docs/estatuto-social.pdf" target="_blank" rel="noopener">
+              Estatuto Social <span class="doc-info">(PDF<span class="sr-only">, abre em nova aba</span>)</span>
             </a>
           </li>
           <li>
-            <a href="docs/ata-fundacao.pdf" target="_blank">
-              Ata de Fundação
+            <a href="docs/ata-fundacao.pdf" target="_blank" rel="noopener">
+              Ata de Fundação <span class="doc-info">(PDF<span class="sr-only">, abre em nova aba</span>)</span>
             </a>
           </li>
           <li>
-            <a href="docs/cnpj.pdf" target="_blank">
-              Comprovante de Inscrição no CNPJ
-            </a>
-          </li>
-        </ul>
-      </section>
-      
-      <section class="transparencia-section">
-        <h2>Prestação de Contas</h2>
-        <ul class="doc-list">
-          <li>
-            <a href="docs/relatorio-atividades-2025.pdf" target="_blank">
-              Relatório de Atividades 2025
-            </a>
-          </li>
-          <li>
-            <a href="docs/relatorio-financeiro-2025.pdf" target="_blank">
-              Relatório Financeiro 2025
+            <a href="docs/cnpj.pdf" target="_blank" rel="noopener">
+              Comprovante de Inscrição no CNPJ <span class="doc-info">(PDF<span class="sr-only">, abre em nova aba</span>)</span>
             </a>
           </li>
         </ul>
       </section>
 
-      <section class="transparencia-section">
-        <h2>Projetos e Editais</h2>
+      <section class="transparencia-section" aria-labelledby="docs-contas">
+        <h2 id="docs-contas">Prestação de Contas</h2>
         <ul class="doc-list">
           <li>
-            <a href="docs/plano-trabalho-2025.pdf" target="_blank">
-              Plano de Trabalho 2025
+            <a href="docs/relatorio-atividades-2025.pdf" target="_blank" rel="noopener">
+              Relatório de Atividades 2025 <span class="doc-info">(PDF<span class="sr-only">, abre em nova aba</span>)</span>
+            </a>
+          </li>
+          <li>
+            <a href="docs/relatorio-financeiro-2025.pdf" target="_blank" rel="noopener">
+              Relatório Financeiro 2025 <span class="doc-info">(PDF<span class="sr-only">, abre em nova aba</span>)</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="transparencia-section" aria-labelledby="docs-projetos">
+        <h2 id="docs-projetos">Projetos e Editais</h2>
+        <ul class="doc-list">
+          <li>
+            <a href="docs/plano-trabalho-2025.pdf" target="_blank" rel="noopener">
+              Plano de Trabalho 2025 <span class="doc-info">(PDF<span class="sr-only">, abre em nova aba</span>)</span>
             </a>
           </li>
         </ul>
@@ -72,6 +105,15 @@
 
     </div>
   </main>
+
+  <footer class="footer">
+    <div class="contato-container">
+      <p><strong>Instituto Transformação</strong></p>
+      <p>Rua Bonfim, 25 - Vila Amélia, Nova Friburgo - RJ, CEP 28625-570.</p>
+      <p><a href="mailto:institutotransformacao.nf@gmail.com">institutotransformacao.nf@gmail.com</a></p>
+      <p class="footer-copy">© 2026 · Projeto Social</p>
+    </div>
+  </footer>
 
 </body>
 </html>
